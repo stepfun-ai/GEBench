@@ -3,9 +3,9 @@
 <div align="center">
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/pdf/2602.09007)
-[![Project Page](https://img.shields.io/badge/Project-Page-blue)](YOUR_PROJECT_PAGE_URL)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://stepfun-ai.github.io/GEBench/)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-green)](https://huggingface.co/datasets/stepfun-ai/GEBench)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 ![Task: GUI Generation](https://img.shields.io/badge/Task-GUI%20Generation-1E90FF)
 
 </div>
@@ -323,7 +323,7 @@ python scripts/evaluate.py --data-type type5 --output-folder outputs/gemini/05_g
 </tr>
 </table>
 
-**Legend:** <span style="background-color: #FFB81C; padding: 2px 6px;">Orange (🥇 Top 1)</span> and <span style="background-color: #F5DEB3; padding: 2px 6px;">Champagne (🥈 Top 2)</span> indicate the best performers.
+<!-- **Legend:** <span style="background-color: #FFB81C; padding: 2px 6px;">Orange (🥇 Top 1)</span> and <span style="background-color: #F5DEB3; padding: 2px 6px;">Champagne (🥈 Top 2)</span> indicate the best performers. -->
 
 ## Citation
 
